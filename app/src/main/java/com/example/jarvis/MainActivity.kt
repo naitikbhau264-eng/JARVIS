@@ -118,7 +118,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             setHintTextColor(Color.GRAY)
             setTextColor(Color.WHITE)
             textSize = 13f
-            singleLine = true
+            isSingleLine = true
             setPadding(12, 8, 12, 8)
             setBackground(rounded(Color.rgb(20, 32, 52)))
         }
@@ -127,7 +127,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             setHintTextColor(Color.GRAY)
             setTextColor(Color.WHITE)
             textSize = 13f
-            singleLine = true
+            isSingleLine = true
             inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD
             setPadding(12, 8, 12, 8)
             setBackground(rounded(Color.rgb(20, 32, 52)))
